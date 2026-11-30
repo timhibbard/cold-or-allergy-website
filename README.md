@@ -10,6 +10,5 @@ Static site for the Cold or Allergy iPhone app, served by GitHub Pages at
 Plain HTML + CSS, no build step. Edit and push to `main`.
 
 ## Before launch
-- Replace the "Coming soon" button with the official App Store badge and app link.
 - Replace `assets/screen-today.png` with final screenshots.
 - Review `privacy.html` against the shipped app.
